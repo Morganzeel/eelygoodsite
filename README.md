@@ -4,9 +4,7 @@
 My personal website, made in Astro.
 This site was made to store my blog posts, contact info, etc.
 
-The template (main branch) is freely available for others to use.
-
-The personal branch is the actual website itself (eelygood.com)
+You are free to use this site as a reference for your own projects
 
 
 
