@@ -2,7 +2,7 @@
 ---
 layout: ../../layouts/Blogpost_layout.astro
 title: 'Configuring Zabbix for my Homelab'
-imageUrl: "https://i.postimg.cc/c4JQXjB1/ccna.png"
+imageUrl: "https://i.postimg.cc/gkKfWQPm/zabbix.png"
 category: "Homelab"
 date: "Nov 23, 2026"
 link: "/posts/homelab_zabbix"
